@@ -1,0 +1,252 @@
+:root{
+    --Navy850: hsl(217, 28%, 15%);
+    --Navy900: hsl(218, 28%, 13%);
+    --Navy950: hsl(216, 53%, 9%);
+    --Navy800: hsl(219, 30%, 18%);
+    --Teal200: hsl(176, 68%, 64%);
+    --Cyan500: hsl(198, 60%, 50%);
+    --Red500: hsl(0, 100%, 63%);
+}
+
+body{
+    background-color: var(--Navy900);
+    margin: 0;
+}
+
+.navbar{
+    justify-content: space-between;
+    background-color: var(--Navy900);
+    display: flex;
+    padding: 24px 32px;
+    margin-bottom: 42px;
+
+}
+
+.navbar img{
+    margin-top:20px;
+    margin-left:20px;
+}
+
+.nav-link a{
+    display: flex;
+    gap: 35px;
+    justify-content: right;
+    margin-top: 10px;
+    margin-right: 40px;
+    list-style: none;
+    text-decoration: none;
+    color: white;
+}
+.nav-links{
+    text-decoration: none;
+    color: white;
+    display: flex;
+    list-style: none;
+    font-size: 18px;
+    padding: 0;
+    margin: 0;
+}
+
+.introduction-container{
+    text-align: center;
+    width: 30%;
+    margin: auto;
+    color: white;
+}
+
+.introduction-container img{
+    width: 100%;
+}
+
+.btn{
+    background-color: var(--Teal200);
+    color: white;
+    padding: 16px;
+    width: 250px;
+    border-radius: 30px;
+    background-image: linear-gradient(to right, var(--Teal200), var(--Cyan500));
+    border: none;
+}
+
+.btn:hover{
+    cursor: pointer;
+    background: var(--Teal200);
+}
+
+.nav-link:hover{
+
+}
+
+.features-container{
+    text-align: center;
+    color: white;
+    margin: auto;
+    width: 50%;
+}
+.row{
+    display: flex;
+    margin-top: 128px;
+    gap: 64px;
+}
+
+.feature {
+    width: 50%;
+}
+
+.feature img{
+    height: 84px;
+    width: auto;
+}
+.left-side{
+    margin: auto;
+    padding-top: 200px;
+
+}
+.right-side{
+    text-align: left;
+    color: white;
+    font-size: 18px;
+    margin:auto;
+}
+
+.right-side a {
+    color: var(--Teal200);
+}
+
+.stay-active-container{
+    display: flex;
+}
+
+.testimonials-container{
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.testimonial{
+    background-color: var(--Navy800);
+    width: 25%;
+    color: white;
+    padding: 16px;
+    border-radius: 10px;
+    margin-top:200px;
+    margin-bottom: 200px;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+.testimonial img{
+    margin-top: 16px;
+    height: 32px;
+    width: auto;
+    border-radius: 30px;
+}
+.testimonial-profile{
+    display: flex;
+}
+.testimonial-name{
+    margin-left: 16px;
+    font-size: 10px;
+}
+.testimonial h3{
+    font-weight: bold;
+}
+
+.testimonial h4{
+    font-weight: normal;
+}
+
+.newsletter-container{
+    margin: auto;
+    background-color: var(--Navy800);
+    width: 60%;
+    justify-content: center;
+    border-radius: 10px;
+    padding: 32px;
+
+}
+.newsletter-container h2{
+    color: white;
+    text-align: center;
+    font-size: 36px;
+}
+.newsletter-container p {
+    color: white;
+    text-align: center;
+    font-size: 12px;
+    width: 80%;
+    margin: auto;
+}
+.newsletter-form{
+    display: flex;
+    justify-content: center;
+}
+.newsletter-form button{
+    background-color: var(--Teal200);
+    color: white;
+    padding: 16px;
+    width: 200px;
+    border-radius: 30px;
+    background-image: linear-gradient(to right, var(--Teal200), var(--Cyan500));
+    border: none;
+    margin-top: 50px;
+    margin-left: 50px;
+    margin-bottom: 50px;
+}
+.newsletter-form input{
+    padding: 16px;
+    color: white;
+    text-align: left;
+    border-radius: 32px;
+    width: 430px;
+    margin-top: 50px;
+}
+
+.standalone-logo{
+    background-color: var(--Navy950);
+}
+
+.main-footer{
+    background-color: var(--Navy950);
+}
+.standalone-logo{
+    background-color: var(--Navy950);
+}
+.main-footer{
+    background-color: var(--Navy950);
+    color: white;
+    padding: 16px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.location p {
+    margin: 0 0 0 20px;
+}
+.location{
+    width: 20%;
+    display: flex;
+    margin-top: 10px;
+}
+
+.contact a{
+    text-decoration: none;
+    color: white;
+
+}
+.footer-links{
+        list-style: none;
+}
+.footer-links li{
+    margin-bottom: 16px;
+    font-size: 20px;
+    list-style: none;
+}
+.social-icons{
+    font-size: 24px;
+}
+.social-icons .fa{
+    padding: 16px;
+    border-radius: 50%;
+    border: 2px solid white;
+
+
+}
